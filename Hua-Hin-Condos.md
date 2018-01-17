@@ -1,1 +1,1 @@
-Hua Hin Condos
+# [Condos for sale Hua Hin](http://propertypagesthailand.com/CondominiumsForSale/Hua-Hin) for the very latest condo for sale listings in Hua Hin
