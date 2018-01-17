@@ -1,1 +1,1 @@
-Koh Lanta condos
+# [Condos for sale Koh Lanta](http://propertypagesthailand.com/CondominiumsForSale/Koh-Lanta) for the very latest condo for sale listings in Koh Lanta
