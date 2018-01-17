@@ -1,1 +1,1 @@
-Phuket condos
+# [Condos for sale Phuket](http://propertypagesthailand.com/CondominiumsForSale/Phuket) for the very latest condo for sale listings in Phuket
