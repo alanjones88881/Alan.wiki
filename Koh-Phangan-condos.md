@@ -1,1 +1,1 @@
-Koh Phangan condos
+# [Condos for sale Koh Phangan](http://propertypagesthailand.com/CondominiumsForSale/Koh-Phangan) for the very latest condo for sale listings in Koh Phangan
