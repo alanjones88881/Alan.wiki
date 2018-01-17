@@ -1,1 +1,1 @@
-Khanom condos 2
+# [Condos for rent Khanom](http://propertypagesthailand.com/CondominiumRentals/Khanom) for the very latest condo for rent listings in Khanom.
