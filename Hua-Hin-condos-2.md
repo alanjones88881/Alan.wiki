@@ -1,1 +1,1 @@
-Hua Hin condos 2
+# [Condos for rent Hua Hin](http://propertypagesthailand.com/CondominiumRentals/Hua-Hin) for the very latest condo for rent listings in Hua Hin.
