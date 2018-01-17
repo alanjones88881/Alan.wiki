@@ -1,0 +1,1 @@
+# [Condos for rent Bangkok](http://propertypagesthailand.com/CondominiumRentals/Bangkok) for the very latest condo for rent listings in Bangkok.
