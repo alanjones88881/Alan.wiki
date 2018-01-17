@@ -1,1 +1,1 @@
-Koh Samui condos 
+# [Condos for sale Koh Samui](http://propertypagesthailand.com/CondominiumsForSale/Ko-Samui) for the very latest condo for sale listings in Koh Samui
