@@ -1,1 +1,1 @@
-Chiang Mai condos 2
+# [Condos for rent Chiang Mai](http://propertypagesthailand.com/CondominiumRentals/Chiang-Mai) for the very latest condo for rent listings in Chiang Mai.
