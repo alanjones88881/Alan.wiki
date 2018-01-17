@@ -1,1 +1,1 @@
-Koh Lanta condos 2
+# [Condos for rent Koh Lanta](http://propertypagesthailand.com/CondominiumRentals/Koh-Lanta) for the very latest condo for rent listings in Koh Lanta.
