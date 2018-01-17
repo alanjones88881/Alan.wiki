@@ -1,1 +1,1 @@
-Khanom condos
+# [Condos for sale Khanom](http://propertypagesthailand.com/CondominiumsForSale/Khanom) for the very latest condo for sale listings in Khanom
