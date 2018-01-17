@@ -1,1 +1,1 @@
-Pattaya condos 2
+# [Condos for rent Pattaya](http://propertypagesthailand.com/CondominiumRentals/Pattaya) for the very latest condo for rent listings in Pattaya.
