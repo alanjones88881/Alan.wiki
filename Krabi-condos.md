@@ -1,1 +1,1 @@
-Krabi condos
+# [Condos for sale Krabi ](http://propertypagesthailand.com/CondominiumsForSale/Krabi) for the very latest condo for sale listings in Krabi 
