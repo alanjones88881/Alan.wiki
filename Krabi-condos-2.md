@@ -1,1 +1,1 @@
-Krabi condos 2
+# [Condos for rent Krabi](http://propertypagesthailand.com/CondominiumRentals/Krabi) for the very latest condo for rent listings in Krabi.
