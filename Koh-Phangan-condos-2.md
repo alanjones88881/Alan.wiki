@@ -1,1 +1,1 @@
-Koh Phangan condos 2
+# [Condos for rent Koh Phangan](http://propertypagesthailand.com/CondominiumRentals/Koh-Phangan) for the very latest condo for rent listings in Koh Phangan.
