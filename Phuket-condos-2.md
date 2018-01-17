@@ -1,1 +1,1 @@
-Phuket condos 2
+# [Condos for rent Phuket](http://propertypagesthailand.com/CondominiumRentals/Phuket) for the very latest condo for rent listings in Phuket.
