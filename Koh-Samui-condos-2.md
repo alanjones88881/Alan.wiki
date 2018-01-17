@@ -1,1 +1,1 @@
-Koh Samui condos 2
+# [Condos for rent Koh Samui](http://propertypagesthailand.com/CondominiumRentals/Ko-Samui) for the very latest condo for rent listings in Koh Samui.
